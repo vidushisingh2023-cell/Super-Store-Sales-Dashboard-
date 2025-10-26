@@ -76,10 +76,12 @@ Consumer Segment drives nearly half of the total sales
 California leads all states in total sales performance
 
 Sales Forecast indicates an average of $3K/day for the next 15 days
+
 🖼️ Dashboard Screenshots
 1️⃣ Super Store Sales Dashboard
 
 2️⃣ 15 Days Sales Forecast Dashboard
+
 🧠 Insights & Business Impact
 
 Helps business teams identify high-performing regions and product categories.
