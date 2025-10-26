@@ -79,7 +79,7 @@ Sales Forecast indicates an average of $3K/day for the next 15 days
 
 🖼️ Dashboard Screenshots
 1️⃣ Super Store Sales Dashboard
-
+https://github.com/vidushisingh2023-cell/Super-Store-Sales-Dashboard-/blob/main/super%20store%20sales%20dashboard.jpg
 2️⃣ 15 Days Sales Forecast Dashboard
 
 🧠 Insights & Business Impact
